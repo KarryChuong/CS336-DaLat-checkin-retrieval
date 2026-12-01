@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+dist/
+
+# Ảnh thô trước khi xử lý (nặng, còn EXIF) -> không đưa lên git
+dataset_raw/

@@ -1,0 +1,9 @@
+numpy
+Pillow
+pillow-heif            # đọc ảnh .HEIC (không bắt buộc)
+sentence-transformers>=2.2
+torch
+gradio>=4.0
+# Chỉ cần cho caption_images.py (chạy trên Colab/Kaggle có GPU):
+transformers>=4.49
+accelerate

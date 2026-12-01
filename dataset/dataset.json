@@ -1,0 +1,442 @@
+[
+  {
+    "id": "img_01",
+    "file": "images/img_01.jpg",
+    "location": "caffee_hoang_hon_chieu",
+    "source_file": "caffee_hoang_hon_chieu/cong-vao-tiem-ca-phe-hoang-hon-chieu-1695081640.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_02",
+    "file": "images/img_02.jpg",
+    "location": "caffee_hoang_hon_chieu",
+    "source_file": "caffee_hoang_hon_chieu/khong-gian-tiem-ca-phe-hoang-hon-chieu-dep-1695081640.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_03",
+    "file": "images/img_03.jpg",
+    "location": "caffee_hoang_hon_chieu",
+    "source_file": "caffee_hoang_hon_chieu/tiem-ca-phe-hoang-hon-chieu-9-1536x1152.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_04",
+    "file": "images/img_04.jpg",
+    "location": "caffee_hoang_hon_chieu",
+    "source_file": "caffee_hoang_hon_chieu/tiem-ca-phe-hoang-hon-chieu-ban-dem-1695081658.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_05",
+    "file": "images/img_05.jpg",
+    "location": "canh_dong_hoa_huong_duong",
+    "source_file": "canh_dong_hoa_huong_duong/di-tham-quan-canh-dong-hoa-huong-duong-o-da-lat-h1.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_06",
+    "file": "images/img_06.jpg",
+    "location": "canh_dong_hoa_huong_duong",
+    "source_file": "canh_dong_hoa_huong_duong/lac-vao-mua-hoa-huong-duong-da-lat-ruc-chay-tren-nhung-ngon-doi-xanh-04-1635795619.jpeg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_07",
+    "file": "images/img_07.jpg",
+    "location": "canh_dong_hoa_huong_duong",
+    "source_file": "canh_dong_hoa_huong_duong/Truy-tim-nhung-canh-dong-hoa-huong-duong-Da-Lat-dep-ngo-ngang-tai-thanh-pho-ngan-hoa-02-1634939392.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_08",
+    "file": "images/img_08.jpg",
+    "location": "canh_dong_hoa_huong_duong",
+    "source_file": "canh_dong_hoa_huong_duong/vuon_hoa_da_lat_8.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_09",
+    "file": "images/img_09.jpg",
+    "location": "cho_dem",
+    "source_file": "cho_dem/2079950896-1669026633891.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_10",
+    "file": "images/img_10.jpg",
+    "location": "cho_dem",
+    "source_file": "cho_dem/cho-dem-cho-am-phu-da-lat-5f6c6a343f9fa.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_11",
+    "file": "images/img_11.jpg",
+    "location": "cho_dem",
+    "source_file": "cho_dem/cho-dem-da-lat-2.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_12",
+    "file": "images/img_12.jpg",
+    "location": "cho_dem",
+    "source_file": "cho_dem/optimize_cho-dem-da-lat-01.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_13",
+    "file": "images/img_13.jpg",
+    "location": "chua_linh_quy_phap_an",
+    "source_file": "chua_linh_quy_phap_an/1bb06e58c201e17a778cef9310e817d8.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_14",
+    "file": "images/img_14.jpg",
+    "location": "chua_linh_quy_phap_an",
+    "source_file": "chua_linh_quy_phap_an/chua-linh-quy-phap-an-af2.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_15",
+    "file": "images/img_15.jpg",
+    "location": "chua_linh_quy_phap_an",
+    "source_file": "chua_linh_quy_phap_an/cong-troi.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_16",
+    "file": "images/img_16.jpg",
+    "location": "chua_linh_quy_phap_an",
+    "source_file": "chua_linh_quy_phap_an/linh-quy-phap-an-1-1762487288.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_17",
+    "file": "images/img_17.jpg",
+    "location": "dinh_langbiang",
+    "source_file": "dinh_langbiang/cung-duong-trekking-o-da-lat-1-1433.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_18",
+    "file": "images/img_18.jpg",
+    "location": "dinh_langbiang",
+    "source_file": "dinh_langbiang/dinh_lang_bi_ang.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_19",
+    "file": "images/img_19.jpg",
+    "location": "dinh_langbiang",
+    "source_file": "dinh_langbiang/huong-dan-duong-di-dinh-langbiang-da-lat-h1.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_20",
+    "file": "images/img_20.jpg",
+    "location": "dinh_langbiang",
+    "source_file": "dinh_langbiang/Kham-pha-khu-du-lich-Langbiang.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_21",
+    "file": "images/img_21.jpg",
+    "location": "doi_thong_hai_mo",
+    "source_file": "doi_thong_hai_mo/Da-Lat-co-may-loai-thong-850x637.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_22",
+    "file": "images/img_22.jpg",
+    "location": "doi_thong_hai_mo",
+    "source_file": "doi_thong_hai_mo/doi-thong-hai-mo-3.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_23",
+    "file": "images/img_23.jpg",
+    "location": "doi_thong_hai_mo",
+    "source_file": "doi_thong_hai_mo/doi-thong-hai-mo-7_1689398614.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_24",
+    "file": "images/img_24.jpg",
+    "location": "doi_thong_hai_mo",
+    "source_file": "doi_thong_hai_mo/kham-pha-doi-thong-hai-mo-mot-goc-tram-lang-giua-vung-nui-rung-da-lat_9.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_25",
+    "file": "images/img_25.jpg",
+    "location": "ga_da_lat",
+    "source_file": "ga_da_lat/dia-diem-check-in-da-lat-30-768x432.png",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_26",
+    "file": "images/img_26.jpg",
+    "location": "ga_da_lat",
+    "source_file": "ga_da_lat/ga-da-lat-nhin-tu-tren-cao.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_27",
+    "file": "images/img_27.jpg",
+    "location": "ga_da_lat",
+    "source_file": "ga_da_lat/ga-da-lat.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_28",
+    "file": "images/img_28.jpg",
+    "location": "ga_da_lat",
+    "source_file": "ga_da_lat/ga_da_lat.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_29",
+    "file": "images/img_29.jpg",
+    "location": "ho_tuyen_lam",
+    "source_file": "ho_tuyen_lam/chill-out-mot-ngay-binh-yen-tai-ho-tuyen-lam-da-lat-2.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_30",
+    "file": "images/img_30.jpg",
+    "location": "ho_tuyen_lam",
+    "source_file": "ho_tuyen_lam/ho-tuyen-lam-1.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_31",
+    "file": "images/img_31.jpg",
+    "location": "ho_tuyen_lam",
+    "source_file": "ho_tuyen_lam/ho-tuyen-lam.jpeg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_32",
+    "file": "images/img_32.jpg",
+    "location": "ho_tuyen_lam",
+    "source_file": "ho_tuyen_lam/Hồ-Tuyền-Lâm-Đà-Lạt-3.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_33",
+    "file": "images/img_33.jpg",
+    "location": "ho_xuan_huong",
+    "source_file": "ho_xuan_huong/1000hoxuanhuong-3568.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_34",
+    "file": "images/img_34.jpg",
+    "location": "ho_xuan_huong",
+    "source_file": "ho_xuan_huong/1770868821400-uc6ryy.png",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_35",
+    "file": "images/img_35.jpg",
+    "location": "ho_xuan_huong",
+    "source_file": "ho_xuan_huong/ho-xuan-huong-5.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_36",
+    "file": "images/img_36.jpg",
+    "location": "ho_xuan_huong",
+    "source_file": "ho_xuan_huong/ho-xuan-huong-da-lat-10.jpeg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_37",
+    "file": "images/img_37.jpg",
+    "location": "nha_tho_domaine_de_marie",
+    "source_file": "nha_tho_domaine_de_marie/gioi-thieu-ve-nha-tho-domaine-de-marie-2.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_38",
+    "file": "images/img_38.jpg",
+    "location": "nha_tho_domaine_de_marie",
+    "source_file": "nha_tho_domaine_de_marie/nha-tho-domaine-da-lat.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_39",
+    "file": "images/img_39.jpg",
+    "location": "nha_tho_domaine_de_marie",
+    "source_file": "nha_tho_domaine_de_marie/Nhà-thờ-Domaine-de-Marie-3.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_40",
+    "file": "images/img_40.jpg",
+    "location": "nha_tho_domaine_de_marie",
+    "source_file": "nha_tho_domaine_de_marie/o-dau.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_41",
+    "file": "images/img_41.jpg",
+    "location": "quang_truong_lam_vien",
+    "source_file": "quang_truong_lam_vien/145.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_42",
+    "file": "images/img_42.jpg",
+    "location": "quang_truong_lam_vien",
+    "source_file": "quang_truong_lam_vien/quang-truong-lam-vien-2.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_43",
+    "file": "images/img_43.jpg",
+    "location": "quang_truong_lam_vien",
+    "source_file": "quang_truong_lam_vien/quang-truong-lam-vien-4-1743.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_44",
+    "file": "images/img_44.jpg",
+    "location": "quang_truong_lam_vien",
+    "source_file": "quang_truong_lam_vien/quang-truong-lam-vien.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_45",
+    "file": "images/img_45.jpg",
+    "location": "thac_datanla",
+    "source_file": "thac_datanla/image5-compressed.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_46",
+    "file": "images/img_46.jpg",
+    "location": "thac_datanla",
+    "source_file": "thac_datanla/kham-pha-su-hap-dan-ben-trong-thac-datanla-giua-da-lat-mong-mo-1634632185.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_47",
+    "file": "images/img_47.jpg",
+    "location": "thac_datanla",
+    "source_file": "thac_datanla/Thac-Datanla.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_48",
+    "file": "images/img_48.jpg",
+    "location": "thac_datanla",
+    "source_file": "thac_datanla/truyen-thuyet-thac-datanla-da-lat.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_49",
+    "file": "images/img_49.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/5quan_ca_phe_vibe_co_tich_o_da_lat0.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_50",
+    "file": "images/img_50.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/du_lich_da_lat.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_51",
+    "file": "images/img_51.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/hinh-anh-da-lat-dep-ve-dem_085718106.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_52",
+    "file": "images/img_52.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/hinh-anh-da-lat-mo-suong-sang-som_085718200.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_53",
+    "file": "images/img_53.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/hinh-anh-nha-tho-chinh-toa-da-lat_085719419.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_54",
+    "file": "images/img_54.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/thac-pongour.jpg",
+    "caption": "",
+    "caption_en": ""
+  },
+  {
+    "id": "img_55",
+    "file": "images/img_55.jpg",
+    "location": "_nhieu",
+    "source_file": "_nhieu/thap-truyen-hinh-da-lat-thap-vnpt-kien-truc-1784461600.jpg",
+    "caption": "",
+    "caption_en": ""
+  }
+]
