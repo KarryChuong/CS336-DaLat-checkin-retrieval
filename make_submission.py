@@ -1,7 +1,7 @@
 """Đóng gói file ZIP nộp bài (bỏ cache, .git).
 
 Chạy:  python make_submission.py
-Kết quả: dist/CS336_<tên thư mục repo>.zip
+Kết quả: dist/<tên thư mục repo>.zip
 """
 from __future__ import annotations
 

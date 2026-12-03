@@ -68,6 +68,8 @@ dataset/
 
 ## Cách chạy
 
+> Repo đã có sẵn `dataset/` (ảnh, caption đã sửa tay, truy vấn) và kết quả — có thể bỏ qua Bước 0 và chạy thẳng từ Bước 1.
+
 ### Bước 0 — Chuẩn bị dataset (làm 1 lần)
 
 ```bash
@@ -107,7 +109,7 @@ Chạy `build_dataset.py` trên máy, commit + push `dataset/` lên GitHub, rồ
 !python caption_images.py --model Qwen/Qwen2.5-VL-7B-Instruct
 from google.colab import files; files.download("dataset/dataset.json")
 ```
-Chép `dataset.json` tải về đè lên `dataset/dataset.json` trên máy. Mất khoảng 5–10 phút cho 50 ảnh.
+Chép `dataset.json` tải về đè lên `dataset/dataset.json` trên máy. Mất khoảng 5–10 phút cho 55 ảnh.
 
 ### Chạy so sánh trên Google Colab
 
