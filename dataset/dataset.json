@@ -22,8 +22,8 @@
     "file": "images/img_03.jpg",
     "location": "caffee_hoang_hon_chieu",
     "source_file": "caffee_hoang_hon_chieu/tiem-ca-phe-hoang-hon-chieu-9-1536x1152.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi bao phủ bởi sương mù mỏng. Trên ban công, có bốn chiếc ghế bằng tre với gối màu sắc rực rỡ. Cây cỏ xanh tươi mọc bên cạnh ban công, tạo nên một không gian yên tĩnh và thư giãn. Ánh sáng nhẹ nhàng của buổi sớm hoặc chiều tạo nên một bầu không khí bình yên. Không có người trong hình.",
-    "caption_en": "The photo captures a serene morning scene overlooking a mist-covered valley with rolling hills and scattered buildings. Wooden chairs with colorful cushions are arranged on a wooden deck, offering a tranquil spot to enjoy the view. The sky is soft with hues of orange and pink, suggesting early morning light. The landscape is lush with greenery, and the mist adds a dreamy quality to the scene.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi bao phủ bởi sương mù mỏng. Trên ban công, có năm chiếc ghế bằng tre với gối màu sắc rực rỡ. Cây cỏ xanh tươi mọc bên cạnh ban công, tạo nên một không gian yên tĩnh và thư giãn. Ánh sáng nhẹ nhàng của buổi sớm hoặc chiều tạo nên một bầu không khí bình yên. Không có người trong hình.",
+    "caption_en": "The photo captures a serene morning scene overlooking a mist-covered valley with rolling hills and scattered buildings. Five bamboo chairs with colorful cushions are arranged on a wooden deck, offering a tranquil spot to enjoy the view. The sky is soft with hues of orange and pink, suggesting early morning light. The landscape is lush with greenery, and the mist adds a dreamy quality to the scene. No people are visible in the image.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -40,7 +40,7 @@
     "file": "images/img_05.jpg",
     "location": "canh_dong_hoa_huong_duong",
     "source_file": "canh_dong_hoa_huong_duong/di-tham-quan-canh-dong-hoa-huong-duong-o-da-lat-h1.jpg",
-    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới bầu trời xanh trong lành, với ánh nắng mặt trời chiếu sáng mạnh mẽ. Không có người trong khung hình, và góc nhìn là từ trên cao xuống thấp, cho thấy tầm nhìn rộng của cánh đồng hoa hướng dương.",
+    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới bầu trời xanh trong lành, với ánh nắng mặt trời chiếu sáng mạnh mẽ. Không có người trong khung hình, và góc nhìn là từ tầm thấp hướng ra, cho thấy tầm nhìn rộng của cánh đồng hoa hướng dương.",
     "caption_en": "The photo depicts a vibrant sunflower field under a clear blue sky with scattered clouds. The sunflowers are in full bloom, displaying bright yellow petals and green leaves. The scene is bathed in natural daylight, suggesting it was taken during the day. There are no people visible in the image, and the viewpoint appears to be from a low angle, looking up at the expansive field.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -49,7 +49,7 @@
     "file": "images/img_06.jpg",
     "location": "canh_dong_hoa_huong_duong",
     "source_file": "canh_dong_hoa_huong_duong/lac-vao-mua-hoa-huong-duong-da-lat-ruc-chay-tren-nhung-ngon-doi-xanh-04-1635795619.jpeg",
-    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới bầu trời xanh với vài đám mây trắng. Ánh nắng mặt trời chiếu sáng mạnh mẽ, tạo nên một khung cảnh tươi vui và sống động. Không có người trong hình, góc nhìn là từ trên cao xuống thấp, tập trung vào cánh đồng hoa hướng dương.",
+    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới bầu trời xanh với vài đám mây trắng. Ánh nắng mặt trời chiếu sáng mạnh mẽ, tạo nên một khung cảnh tươi vui và sống động. Không có người trong hình, góc nhìn là từ tầm thấp hướng ra, tập trung vào cánh đồng hoa hướng dương.",
     "caption_en": "The photo depicts a vibrant sunflower field under a bright blue sky with scattered white clouds. The sunflowers are in full bloom, displaying their bright yellow petals and green centers, set against lush green foliage. The scene is bathed in natural daylight, suggesting a sunny day. There are no people visible in the image, and the viewpoint appears to be from a low angle, looking up at the expansive field.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -67,8 +67,8 @@
     "file": "images/img_08.jpg",
     "location": "canh_dong_hoa_huong_duong",
     "source_file": "canh_dong_hoa_huong_duong/vuon_hoa_da_lat_8.jpg",
-    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới ánh nắng mặt trời, với màu vàng tươi sáng của hoa và xanh lá cây của lá. Không có người trong khung hình, và góc nhìn là từ trên cao xuống, cho thấy tầm nhìn rộng lớn của cánh đồng.",
-    "caption_en": "The image shows a vibrant sunflower field under a clear blue sky, with distant mountains faintly visible on the horizon. The sunflowers are bright yellow with dark centers, and the scene is bathed in natural daylight, suggesting a sunny day. A few people can be seen in the distance, adding a sense of scale to the expansive field. The viewpoint appears to be from a low angle, looking up at the towering sunflowers.",
+    "caption": "Bức ảnh cho thấy một cánh đồng hoa hướng dương rực rỡ dưới ánh nắng mặt trời, với màu vàng tươi sáng của hoa và xanh lá cây của lá. Không có người trong khung hình, và góc nhìn là từ tầm thấp, cho thấy tầm nhìn rộng lớn của cánh đồng.",
+    "caption_en": "The image shows a vibrant sunflower field under a clear blue sky, with distant mountains faintly visible on the horizon. The sunflowers are bright yellow with dark centers, and the scene is bathed in natural daylight, suggesting a sunny day. There are no people visible in the image. The viewpoint appears to be from a low angle, looking up at the towering sunflowers.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -85,8 +85,8 @@
     "file": "images/img_10.jpg",
     "location": "cho_dem",
     "source_file": "cho_dem/cho-dem-cho-am-phu-da-lat-5f6c6a343f9fa.jpg",
-    "caption": "Bức ảnh cho thấy một quảng trường lớn với nhiều người tập trung xung quanh, có cây cột trang trí và vườn hoa rực rỡ. Ánh đèn đường và các tòa nhà xung quanh tạo nên không gian sôi động vào ban đêm.",
-    "caption_en": "The photo captures a bustling night scene at a lively market square in a city, illuminated by bright lights. The square features a central fountain surrounded by colorful flower beds, with people walking around and engaging in various activities. The area is vibrant with activity, and the warm glow of the lights contrasts against the dark sky.",
+    "caption": "Bức ảnh cho thấy một vòng xoay lớn với nhiều người tập trung xung quanh, có tượng đài và vườn hoa rực rỡ. Ánh đèn đường và các tòa nhà xung quanh tạo nên không gian sôi động vào ban đêm.",
+    "caption_en": "The photo captures a bustling night scene at a crowded roundabout in a city, illuminated by bright lights. The square features a central monument surrounded by colorful flower beds, with people walking around and engaging in various activities. The area is vibrant with activity, and the warm glow of the lights contrasts against the dark sky.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -103,8 +103,8 @@
     "file": "images/img_12.jpg",
     "location": "cho_dem",
     "source_file": "cho_dem/optimize_cho-dem-da-lat-01.jpg",
-    "caption": "Bức ảnh cho thấy một chợ đêm sôi động với nhiều người dân và khách du lịch. Ánh sáng đèn trang trí rực rỡ, tạo nên không khí ấm cúng và vui nhộn. Có nhiều gian hàng bán hàng lưu niệm và thức ăn đường phố. Người dân và du khách dạo chơi, mua sắm và thưởng thức ẩm thực.",
-    "caption_en": "The photo depicts a bustling night market in Da Lat, Vietnam, with vibrant neon signs illuminating the scene. The market is crowded with people, and colorful balloons add to the festive atmosphere. The lighting is bright, highlighting the lively crowd and the illuminated signage. The viewpoint appears to be from a street-level perspective, capturing the energy and activity of the market.",
+    "caption": "Bức ảnh cho thấy một chợ đêm sôi động với nhiều người dân và khách du lịch. Ánh sáng đèn trang trí và bảng chữ \"Chợ Đêm Đà Lạt\" rực rỡ, tạo nên không khí ấm cúng và vui nhộn. Có nhiều gian hàng bán hàng lưu niệm và thức ăn đường phố. Người dân và du khách dạo chơi, mua sắm và thưởng thức ẩm thực.",
+    "caption_en": "The photo depicts a bustling night market in Da Lat, Vietnam, with vibrant neon signs reading \"Chợ Đêm Đà Lạt\" illuminating the scene. The market is crowded with people, and colorful balloons add to the festive atmosphere. The lighting is bright, highlighting the lively crowd and the illuminated signage. The viewpoint appears to be from a street-level perspective, capturing the energy and activity of the market.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -130,8 +130,8 @@
     "file": "images/img_15.jpg",
     "location": "chua_linh_quy_phap_an",
     "source_file": "chua_linh_quy_phap_an/cong-troi.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi mờ ảo bao phủ bởi sương mù nhẹ. Trong khung cảnh, có hai cổng Torii truyền thống Nhật Bản và một sân rộng được xây dựng trên đỉnh đồi. Mây trắng mỏng phủ kín chân đồi, tạo nên một khung cảnh bình yên và huyền ảo. Ánh sáng mặt trời đang lặn, tạo nên một dải màu sắc rực rỡ trên bầu trời. Không có người trong hình, góc nhìn từ trên cao xuống",
-    "caption_en": "The photo captures a serene sunrise over a misty valley with rolling hills and lush greenery. A traditional Japanese-style torii gate stands at the center of a paved platform, surrounded by a wooden railing. The sky is a gradient of blue and orange hues, with wispy clouds adding to the tranquil atmosphere. The viewpoint offers a panoramic view of the landscape, with no people visible in the scene.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi mờ ảo bao phủ bởi sương mù nhẹ. Trong khung cảnh, có ba cổng Torii truyền thống Nhật Bản và một sân rộng được xây dựng trên đỉnh đồi. Mây trắng mỏng phủ kín chân đồi, tạo nên một khung cảnh bình yên và huyền ảo. Ánh sáng mặt trời đang lặn, tạo nên một dải màu sắc rực rỡ trên bầu trời. Không có người trong hình, góc nhìn từ trên cao xuống",
+    "caption_en": "The photo captures a serene sunrise over a misty valley with rolling hills and lush greenery. Three traditional Japanese-style torii gates stand along the edges of a paved platform, surrounded by a wooden railing. The sky is a gradient of blue and orange hues, with wispy clouds adding to the tranquil atmosphere. The viewpoint offers a panoramic view of the landscape, with no people visible in the scene.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -139,8 +139,8 @@
     "file": "images/img_16.jpg",
     "location": "chua_linh_quy_phap_an",
     "source_file": "chua_linh_quy_phap_an/linh-quy-phap-an-1-1762487288.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi mờ ảo dưới ánh hoàng hôn. Có một sân vườn nhỏ với đèn chiếu sáng, bên cạnh đó là một khu vực ngồi thư giãn trên thảm cát trắng. Người ta đang tụ tập ở đây, tạo nên không khí ấm cúng. Góc nhìn từ trên cao, hướng ra xa, cho thấy tầm nhìn rộng lớn của thiên nhiên.",
-    "caption_en": "The photo shows a serene outdoor setting with a view of rolling hills and a misty horizon. A wooden platform with lanterns and a small structure is visible, along with a group of people sitting on the ground near a sand garden. The scene is bathed in soft evening light, creating a tranquil atmosphere.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi núi mờ ảo dưới ánh hoàng hôn. Có một sân vườn nhỏ với đèn chiếu sáng, bên cạnh đó là một khu vực ngồi thư giãn trên thảm cát trắng. Các nhà sư mặc áo vàng nâu đang ngồi tụ tập ở đây, tạo nên không khí ấm cúng. Góc nhìn từ trên cao, hướng ra xa, cho thấy tầm nhìn rộng lớn của thiên nhiên.",
+    "caption_en": "The photo shows a serene outdoor setting with a view of rolling hills and a misty horizon. A wooden platform with lanterns and a small structure is visible, along with a group of monks in yellow and brown robes sitting on the ground near a sand garden. The scene is bathed in soft evening light, creating a tranquil atmosphere.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -184,7 +184,7 @@
     "file": "images/img_21.jpg",
     "location": "doi_thong_hai_mo",
     "source_file": "doi_thong_hai_mo/Da-Lat-co-may-loai-thong-850x637.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi thông xanh mướt, đường đi uốn lượn qua giữa đồng cỏ vàng rực. Mây trắng mỏng nhẹ bao phủ bầu trời xanh, ánh nắng mặt trời chiếu rọi làm nổi bật màu sắc của thiên nhiên. Không có người trong khung hình, góc nhìn từ trên cao hướng xuống đất.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với đồi thông xanh mướt, đường đi uốn lượn qua giữa đồng cỏ xanh mướt. Mây trắng mỏng nhẹ bao phủ bầu trời xanh, ánh nắng mặt trời chiếu rọi làm nổi bật màu sắc của thiên nhiên. Không có người trong khung hình, góc nhìn ngang tầm mắt dọc theo con đường.",
     "caption_en": "The photo showcases a serene pine hill landscape with lush green grass and a winding path leading through it. The sky is a vibrant blue with scattered white clouds, and the sunlight casts long shadows across the scene, indicating either early morning or late afternoon. There are no visible people in the image, and the overall atmosphere is peaceful and inviting, perfect for a leisurely stroll or golfing experience.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -193,8 +193,8 @@
     "file": "images/img_22.jpg",
     "location": "doi_thong_hai_mo",
     "source_file": "doi_thong_hai_mo/doi-thong-hai-mo-3.jpg",
-    "caption": "Bức ảnh cho thấy một con đường đi dạo qua khu rừng thông, hai bên là cây cối xanh mướt và hàng rào thấp. Trên con đường có một biển hiệu màu đỏ với chữ trắng, phía sau là một hồ nước và một số tòa nhà ở xa. Thời tiết nắng đẹp, bầu trời xanh và có vài đám mây. Không thấy người nào trong hình.",
-    "caption_en": "The photo shows a serene pine hill scene with a dirt path winding through lush greenery. A wooden sign with Vietnamese text stands prominently on the left. The sky is clear and blue, suggesting a sunny day. The area appears tranquil, with no visible people, and the viewpoint is from the entrance of the path leading deeper into the forested landscape.",
+    "caption": "Bức ảnh cho thấy một con đường đi dạo qua khu rừng thông, hai bên là cây cối xanh mướt và hàng rào thấp. Trên con đường có một biển hiệu gỗ màu nâu cam ghi chữ \"ĐỒI THÔNG HAI MỘ\". Thời tiết nắng đẹp, bầu trời xanh và có vài đám mây. Không thấy người nào trong hình.",
+    "caption_en": "The photo shows a serene pine hill scene with a dirt path winding through lush greenery. An orange-brown wooden sign reading \"ĐỒI THÔNG HAI MỘ\" stands prominently on the left. The sky is clear and blue, suggesting a sunny day. The area appears tranquil, with no visible people, and the viewpoint is from the entrance of the path leading deeper into the forested landscape.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -211,7 +211,7 @@
     "file": "images/img_24.jpg",
     "location": "doi_thong_hai_mo",
     "source_file": "doi_thong_hai_mo/kham-pha-doi-thong-hai-mo-mot-goc-tram-lang-giua-vung-nui-rung-da-lat_9.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với hồ nước trong xanh, bao quanh bởi rừng thông xanh rì rào. Trên nền trời xanh có đám mây trắng mỏng, tạo nên một bầu trời trong lành. Có nhiều người đang đi dạo hoặc ngắm cảnh trên đường ven hồ. Ánh sáng mặt trời chiếu rọi, làm nổi bật màu sắc tươi sáng của cảnh quan.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với hồ nước màu xanh rêu, bao quanh bởi rừng thông xanh rì rào. Trên nền trời xanh có đám mây trắng mỏng, tạo nên một bầu trời trong lành. Có vài con ngựa và một số người ở bãi cỏ ven hồ. Ánh sáng mặt trời chiếu rọi, làm nổi bật màu sắc tươi sáng của cảnh quan.",
     "caption_en": "The photo showcases a serene lakeside scene with a backdrop of lush pine trees and vibrant flower gardens. The sky is bright blue with scattered white clouds, indicating a sunny day. People can be seen enjoying horseback riding near the lake's edge. The viewpoint appears to be from across the water, offering a panoramic view of the tranquil landscape.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -220,7 +220,7 @@
     "file": "images/img_25.jpg",
     "location": "ga_da_lat",
     "source_file": "ga_da_lat/dia-diem-check-in-da-lat-30-768x432.png",
-    "caption": "Bức ảnh cho thấy một nhà ga желтого цвета с красной крышей, окружённый зелёными деревьями и кустами. Виден пейзаж с холмами на заднем плане, а также дороги и здания вдали. Солнце светит ярко, создавая теплую атмосферу.",
+    "caption": "Bức ảnh cho thấy một nhà ga màu vàng với mái ngói đỏ, được bao quanh bởi cây xanh và bụi cây. Phía sau là phong cảnh đồi núi cùng đường sá và nhà cửa ở xa. Ánh nắng chiếu rực rỡ, tạo nên bầu không khí ấm áp.",
     "caption_en": "The photo shows an aerial view of a vibrant yellow and red railway station with a distinctive curved roof, surrounded by lush greenery and a well-maintained garden. The sky is clear with soft lighting, suggesting early morning or late afternoon. There are no visible people in the image.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -229,8 +229,8 @@
     "file": "images/img_26.jpg",
     "location": "ga_da_lat",
     "source_file": "ga_da_lat/ga-da-lat-nhin-tu-tren-cao.jpg",
-    "caption": "Bức ảnh cho thấy một nhà ga đường sắt với mái ngói đỏ và tường màu vàng, phản chiếu trên mặt hồ. Ánh sáng mặt trời chiếu rọi, tạo nên một khung cảnh đẹp và yên bình. Không có người trong hình.",
-    "caption_en": "The photo shows a picturesque scene at a railway station in Da Lat, Vietnam. The station building, with its orange walls and red-tiled roof, reflects beautifully in a calm lake in front. The sky is clear and blue, suggesting a sunny day. There are no people visible in the image, and the viewpoint appears to be from across the water, capturing both the station and its reflection.",
+    "caption": "Bức ảnh cho thấy một nhà ga đường sắt với mái ngói đỏ và tường màu vàng, phản chiếu trên vũng nước lớn trước sân. Ánh sáng mặt trời chiếu rọi, tạo nên một khung cảnh đẹp và yên bình. Không có người trong hình.",
+    "caption_en": "The photo shows a picturesque scene at a railway station in Da Lat, Vietnam. The station building, with its orange walls and red-tiled roof, reflects beautifully in a large water puddle in front. The sky is clear and blue, suggesting a sunny day. There are no people visible in the image, and the viewpoint appears to be from across the water, capturing both the station and its reflection.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
@@ -256,7 +256,7 @@
     "file": "images/img_29.jpg",
     "location": "ho_tuyen_lam",
     "source_file": "ho_tuyen_lam/chill-out-mot-ngay-binh-yen-tai-ho-tuyen-lam-da-lat-2.jpg",
-    "caption": "Bức ảnh cho thấy một hồ nước yên bình với bờ cây thông xanh mướt. Ánh nắng chiều tạo nên dải ánh sáng rực rỡ trên mặt nước, phản chiếu lên bầu trời xanh dương và đám mây trắng. Không có người trong khung hình, góc nhìn hướng ra hồ từ một điểm cao.",
+    "caption": "Bức ảnh cho thấy một hồ nước yên bình với bờ cây thông xanh mướt. Ánh nắng chiều tạo nên dải ánh sáng rực rỡ trên mặt nước, phản chiếu lên bầu trời xanh dương và đám mây trắng. Không có người trong khung hình, góc nhìn hướng ra hồ từ ngang tầm mặt nước.",
     "caption_en": "The photo captures a serene lake scene at sunset with tall pine trees lining the shore. The sky is a mix of blue and orange hues, with clouds scattered across it, and the sun is setting behind the trees, casting a warm glow over the water. The reflection of the trees and the sky creates a beautiful mirror effect on the calm lake surface. There are no people visible in the image, and the viewpoint appears to be from a distance, looking towards the horizon where the lake meets the forested hills.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
@@ -283,8 +283,8 @@
     "file": "images/img_32.jpg",
     "location": "ho_tuyen_lam",
     "source_file": "ho_tuyen_lam/Hồ-Tuyền-Lâm-Đà-Lạt-3.jpg",
-    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với hồ nước xanh mướt, bao quanh là rừng thông xanh rì. Có nhiều ngôi nhà lều mái lá nhỏ nằm dọc theo bờ hồ, khói bếp nhẹ nhàng bốc lên giữa những ngôi nhà. Mùa hè, trời nắng nhẹ, ánh sáng tự nhiên tràn đầy. Không thấy người nào trong hình, góc nhìn từ xa, hướng về phía bên kia của hồ.",
-    "caption_en": "The photo shows a serene lakeside scene with thatched-roof huts nestled among lush green pine trees. Smoke rises from some of the huts, indicating activity within. The water is calm, reflecting the greenery and sky. The weather appears overcast, with soft, diffused lighting. A few people can be seen in the distance near the huts. The viewpoint is from across the lake, looking towards the huts and forested hillside.",
+    "caption": "Bức ảnh cho thấy một cảnh quan đẹp với hồ nước xanh mướt, bao quanh là rừng thông xanh rì. Có nhiều ngôi nhà lều mái lá nhỏ nằm dọc theo bờ hồ, khói bếp nhẹ nhàng bốc lên giữa những ngôi nhà. Trời có mây, ánh sáng tự nhiên tràn đầy. Không thấy người nào trong hình, góc nhìn từ xa, hướng về phía bên kia của hồ.",
+    "caption_en": "The photo shows a serene lakeside scene with thatched-roof huts nestled among lush green pine trees. Smoke rises from some of the huts, indicating activity within. The water is calm, reflecting the greenery and sky. The weather appears overcast, with soft, diffused lighting. No people are visible in the image. The viewpoint is from across the lake, looking towards the huts and forested hillside.",
     "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"
   },
   {
