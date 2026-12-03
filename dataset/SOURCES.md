@@ -2,7 +2,7 @@
 
 55 ảnh: 12 điểm check-in ở Đà Lạt × 4 ảnh = 48 ảnh, cộng 7 ảnh gây nhiễu (thư mục `_nhieu`,
 vẫn là cảnh Đà Lạt nhưng không thuộc 12 điểm trên). Toàn bộ ảnh lấy từ các trang du lịch / blog
-trên Internet, chỉ dùng cho mục đích học tập.
+trên Internet (quá nhiều nguồn ảnh nên không thể điền link hết được), chỉ dùng cho mục đích học tập.
 
 | Địa điểm (thư mục) | ID ảnh |
 |---|---|
