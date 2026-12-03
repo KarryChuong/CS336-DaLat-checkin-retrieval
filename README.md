@@ -1,7 +1,8 @@
 # Tìm kiếm địa điểm check-in ở Đà Lạt bằng câu mô tả: So sánh khớp từ khóa trên caption (BM25) và so khớp trực tiếp với ảnh (CLIP)
 
 **Môn:** CS336 — Truy vấn thông tin đa phương tiện
-**Thành viên:** Bùi Huy Chương — MSSV: ……… · ……… — MSSV: ………
+<br>**Lớp:** CS336.R12
+<br>**Thành viên:** Bùi Huy Chương — MSSV: 24520230 · Phạm Quang Hữu Phước — MSSV: 24521411
 
 ## Bài toán
 
@@ -12,7 +13,7 @@ Mỗi ảnh có một caption (tiếng Việt và tiếng Anh). Hai phương ph�
 BM25 so với caption (chữ ↔ chữ), CLIP so thẳng với ảnh (chữ ↔ ảnh, không dùng caption).
 Câu hỏi so sánh: có đáng bỏ công viết caption không, hay để mô hình nhìn thẳng vào ảnh là đủ?
 
-- **Tập tìm kiếm:** 50 ảnh (`dataset/images/`), caption trong `dataset/dataset.json`.
+- **Tập tìm kiếm:** 55 ảnh (`dataset/images/`), caption trong `dataset/dataset.json`.
 - **Truy vấn:** 10 câu trong `dataset/queries.json`. ID ảnh phù hợp (`relevant_ids`) được ghi trước khi chạy so sánh.
 - **Đánh giá:** Hit@5 = số truy vấn có ít nhất 1 ảnh đúng trong top-5 / 10.
 
@@ -42,11 +43,13 @@ dataset/
 `dataset.json` (tạo bởi `build_dataset.py`, caption điền bởi `caption_images.py` rồi người kiểm tra lại)
 ```json
 [
-  {"id": "img_01", "file": "images/img_01.jpg",
-   "location": "ho_xuan_huong", "source_file": "ho_xuan_huong/01.jpg",
-   "caption": "Mặt hồ rộng phẳng lặng, xa xa là đồi thông và nhà cửa, trời nhiều mây ...",
-   "caption_en": "A wide calm lake with pine hills and houses in the distance ...",
-   "caption_model": "Qwen/Qwen2.5-VL-3B-Instruct"}
+  {"id": "img_01", 
+  "file": "images/img_01.jpg",
+  "location": "caffee_hoang_hon_chieu",
+  "source_file": "caffee_hoang_hon_chieu/cong-vao-tiem-ca-phe-hoang-hon-chieu-1695081640.jpg",
+  "caption": "Bức ảnh cho thấy một cảnh quan đẹp với một cấu trúc bằng gỗ hình tam giác, có bảng......",
+  "caption_en": "The photo depicts a serene outdoor setting with a wooden arbor leading to a .....",
+  "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"}
 ]
 ```
 `location` và `source_file` chỉ để hiển thị / truy nguồn — **không** phương pháp nào dùng để tìm kiếm.
@@ -98,10 +101,10 @@ python make_submission.py         # 4. đóng gói ZIP nộp bài
 Chạy `build_dataset.py` trên máy, commit + push `dataset/` lên GitHub, rồi trên Colab:
 
 ```python
-!git clone https://github.com/<tai-khoan>/<ten-repo>.git
-%cd <ten-repo>
+!git clone https://github.com/KarryChuong/CS336-DaLat-checkin-retrieval.git
+%cd CS336-DaLat-checkin-retrieval
 !pip install -q -r requirements.txt
-!python caption_images.py
+!python caption_images.py --model Qwen/Qwen2.5-VL-7B-Instruct
 from google.colab import files; files.download("dataset/dataset.json")
 ```
 Chép `dataset.json` tải về đè lên `dataset/dataset.json` trên máy. Mất khoảng 5–10 phút cho 50 ảnh.
@@ -109,8 +112,8 @@ Chép `dataset.json` tải về đè lên `dataset/dataset.json` trên máy. M�
 ### Chạy so sánh trên Google Colab
 
 ```python
-!git clone https://github.com/<tai-khoan>/text-to-image-retrieval.git
-%cd text-to-image-retrieval
+!git clone https://github.com/KarryChuong/CS336-DaLat-checkin-retrieval.git
+%cd CS336-DaLat-checkin-retrieval
 !pip install -q -r requirements.txt
 !python run_eval.py --lang vi en
 !python app.py --share

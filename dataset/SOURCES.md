@@ -1,13 +1,30 @@
 # Nguồn ảnh
 
-50 ảnh các điểm check-in ở Đà Lạt (kèm một số ảnh gây nhiễu trong thư mục `_nhieu`).
+55 ảnh: 12 điểm check-in ở Đà Lạt × 4 ảnh = 48 ảnh, cộng 7 ảnh gây nhiễu (thư mục `_nhieu`,
+vẫn là cảnh Đà Lạt nhưng không thuộc 12 điểm trên). Toàn bộ ảnh lấy từ các trang du lịch / blog
+trên Internet, chỉ dùng cho mục đích học tập.
 
-| Địa điểm (thư mục) | Ảnh | Nguồn (link) | Giấy phép |
-|---|---|---|---|
-| ga_da_lat | 01–04 | … | … |
-| … | … | … | … |
+| Địa điểm (thư mục) | ID ảnh |
+|---|---|
+| caffee_hoang_hon_chieu | img_01–04 |
+| canh_dong_hoa_huong_duong | img_05–08 |
+| cho_dem | img_09–12 |
+| chua_linh_quy_phap_an | img_13–16 |
+| dinh_langbiang | img_17–20 |
+| doi_thong_hai_mo | img_21–24 |
+| ga_da_lat | img_25–28 |
+| ho_tuyen_lam | img_29–32 |
+| ho_xuan_huong | img_33–36 |
+| nha_tho_domaine_de_marie | img_37–40 |
+| quang_truong_lam_vien | img_41–44 |
+| thac_datanla | img_45–48 |
+| _nhieu | img_49–55 |
 
-- Xử lý: xoay đúng chiều, thu nhỏ cạnh dài còn 1024 px, lưu JPEG, đã xóa EXIF (`build_dataset.py`).
-  Ánh xạ ID ↔ ảnh gốc: trường `source_file` trong `dataset.json`.
-- Caption: viết tự động bằng Qwen2.5-VL-3B-Instruct (`caption_images.py`), sau đó nhóm đọc lại và sửa tay.
-- Câu truy vấn và ảnh phù hợp (`queries.json`): nhóm tự soạn, ghi trước khi chạy so sánh.
+Ánh xạ từng ID ↔ file gốc: trường `source_file` trong `dataset.json`.
+
+## Xử lý
+- Ảnh: xoay đúng chiều, thu nhỏ cạnh dài còn 1024 px, lưu JPEG, xóa EXIF (`build_dataset.py`).
+- `caption` (tiếng Việt): viết tự động bằng Qwen2.5-VL-7B-Instruct (`caption_images.py`),
+  sau đó nhóm đối chiếu với ảnh và sửa tay.
+- `caption_en`: dịch từ `caption` tiếng Việt sau khi nhóm sửa tay, để hai bản có cùng nội dung.
+- `queries.json`: nhóm tự soạn câu truy vấn và chọn ảnh phù hợp, ghi trước khi chạy so sánh.

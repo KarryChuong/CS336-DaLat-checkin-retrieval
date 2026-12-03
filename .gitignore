@@ -3,6 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 dist/
+.vscode/
 
 # Ảnh thô trước khi xử lý (nặng, còn EXIF) -> không đưa lên git
 dataset_raw/
