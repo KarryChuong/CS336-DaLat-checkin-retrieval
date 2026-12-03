@@ -47,8 +47,8 @@ dataset/
   "file": "images/img_01.jpg",
   "location": "caffee_hoang_hon_chieu",
   "source_file": "caffee_hoang_hon_chieu/cong-vao-tiem-ca-phe-hoang-hon-chieu-1695081640.jpg",
-  "caption": "Bức ảnh cho thấy một cảnh quan đẹp với một cấu trúc bằng gỗ hình tam giác, có bảng......",
-  "caption_en": "The photo depicts a serene outdoor setting with a wooden arbor leading to a .....",
+  "caption": "Bức ảnh cho thấy một cảnh quan đẹp với một cấu trúc bằng gỗ hình tam giác, có bảng chữ ...",
+  "caption_en": "The photo shows a beautiful landscape with a triangular wooden structure and a sign reading ...",
   "caption_model": "Qwen/Qwen2.5-VL-7B-Instruct"}
 ]
 ```
@@ -96,7 +96,7 @@ python app.py --share             #    trên Colab/Kaggle: in ra link public
 python make_submission.py         # 4. đóng gói ZIP nộp bài
 ```
 
-### Viết caption trên Google Colab (GPU T4)
+### Viết caption trên Google Colab (GPU A100/L4)
 
 Chạy `build_dataset.py` trên máy, commit + push `dataset/` lên GitHub, rồi trên Colab:
 
@@ -165,15 +165,16 @@ Mức chênh 2/43 là nhỏ, chỉ nên xem là xu hướng.
 **Truy vấn Q08 — "ngôi nhà với hình dạng nụ hoa atiso": CLIP 0/5 (trượt Hit@5) ở cả hai ngôn ngữ,
 BM25 2/5 (vi), 3/5 (en).**
 
-- **CLIP** trả về nhà gỗ (img_49, img_07), nhà thờ Domaine de Marie (img_39, img_38) và chùa (img_13):
-  nó hiểu câu truy vấn theo nghĩa đen là "một ngôi nhà", còn cách người dân ví công trình kính xanh ở
-  Quảng trường Lâm Viên như "nụ hoa atiso" là **tri thức địa phương** mà mô hình chỉ nhìn ảnh không biết.
-  Cosine của cả 5 ảnh dồn trong khoảng 0.261–0.272 (chênh chưa tới 0.01) — CLIP không thấy ảnh nào
+- **CLIP** trả về nhà gỗ (img_49, img_07), nhà thờ Domaine de Marie (img_39, img_38) và chùa (img_13)
+  ở bản tiếng Việt; bản tiếng Anh trả về 4 ảnh nhà thờ Domaine de Marie và nhà ga (img_27). CLIP hiểu
+  câu truy vấn theo nghĩa đen là "một ngôi nhà", còn cách người dân ví công trình kính xanh ở Quảng trường
+  Lâm Viên như "nụ hoa atiso" là **tri thức địa phương** mà mô hình chỉ nhìn ảnh không biết. Cosine của
+  5 ảnh dồn trong khoảng 0.261–0.272 (tiếng Việt) và 0.228–0.249 (tiếng Anh) — CLIP không thấy ảnh nào
   thật sự khớp, thứ hạng gần như ngẫu nhiên.
-- **BM25** xếp đúng img_43 (9.68 điểm) và img_42 (8.30) lên đầu nhờ chữ "atiso" mà nhóm đã thêm vào
-  caption khi sửa tay; từ hạng 3 điểm tụt hẳn xuống ~5.5 và toàn ảnh sai (khớp các từ phổ biến như
-  "ngôi nhà", "hoa"). Hai ảnh còn lại của quảng trường (img_41, img_44) bị bỏ sót vì caption của chúng
-  không có chữ "atiso".
+- **BM25** (tiếng Việt) xếp đúng img_43 (9.68 điểm) và img_42 (8.30) lên đầu nhờ chữ "atiso" mà nhóm đã
+  thêm vào caption khi sửa tay; từ hạng 3 điểm tụt hẳn xuống ~5.5 và toàn ảnh sai (khớp các từ phổ biến
+  như "ngôi nhà", "hoa"). img_41 và img_44 bị bỏ sót vì caption không có chữ "atiso". Ở bản tiếng Anh,
+  BM25 tìm thêm được img_41 nhờ từ "shaped" (caption có "dome-shaped roofs") — khớp chữ, không phải hiểu nghĩa.
 
 → Đây là trường hợp **caption tạo ra giá trị rõ nhất**: con người đưa tri thức địa phương vào caption.
 Nhưng nó cũng cho thấy BM25 **chỉ tìm được những gì caption có ghi**.
@@ -183,11 +184,11 @@ Nhưng nó cũng cho thấy BM25 **chỉ tìm được những gì caption có g
 - **Caption bỏ sót thì BM25 bó tay, CLIP vẫn thấy:** ở Q05, ảnh img_20 có dòng chữ lớn nhưng mô hình viết
   caption không nhận ra nên caption không ghi; BM25 không bao giờ tìm được img_20, còn CLIP (tiếng Anh)
   xếp nó hạng 3 vì nhìn thẳng vào ảnh.
-- **Tách từ tiếng Việt theo âm tiết:** ở Q05, BM25 xếp 3 ảnh thác nước vào hạng 3–5 vì caption của chúng
+- **Tách từ tiếng Việt theo âm tiết:** ở Q05, BM25 (tiếng Việt) xếp 3 ảnh thác nước vào hạng 3–5 vì caption của chúng
   có "**dòng** thác", "tảng đá **lớn**" — khớp âm tiết với "**dòng** chữ **lớn**" dù nghĩa hoàn toàn khác.
   Ở Q06, "**kiến trúc** thời Pháp" làm BM25 xếp hai nhà thờ lên hạng 1–2 (âm tiết "kiến", "trúc" hiếm nên
   được điểm cao), trong khi "xe lửa" và "Pháp" không có trong caption nào.
-- **Lỗi của CLIP thường "có lý" về hình ảnh:** ở Q06, ảnh sai hạng 4–5 là tháp truyền hình trông giống tháp
+- **Lỗi của CLIP thường "có lý" về hình ảnh:** ở Q06, ảnh sai hạng 4–5 của CLIP tiếng Việt là tháp truyền hình trông giống tháp
   Eiffel (img_55) và nhà thờ Domaine de Marie (kiến trúc Pháp) — CLIP hiểu "thời Pháp" bằng hình ảnh.
 
 **Hướng cải thiện:** tách từ tiếng Việt theo từ ghép (vd thư viện `pyvi`, `underthesea`) cho BM25; kết hợp
@@ -208,7 +209,7 @@ không phụ thuộc hoàn toàn vào việc caption có ghi đủ hay không.
 ## Cấu trúc
 
 ```
-text-to-image-retrieval/
+CS336-DaLat-checkin-retrieval/
 ├── build_dataset.py     # bước 0a: ảnh thô theo thư mục địa điểm -> dataset/
 ├── caption_images.py    # bước 0b: viết caption vi + en bằng Qwen2.5-VL
 ├── make_catalog.py      # bước 0c: trang xem ảnh + soạn queries.json
