@@ -49,27 +49,37 @@ __BODY__
 const Q = __QUERIES__;
 let cur = 0;
 const $ = id => document.getElementById(id);
-function render(){
+// Đổ dữ liệu của truy vấn đang chọn vào các ô nhập (chỉ khi đổi truy vấn, KHÔNG gọi lúc đang gõ)
+function fillInputs(){
   const q = Q[cur];
   $("text").value = q.text || ""; $("text_en").value = q.text_en || ""; $("src").value = q.source_img_id || "";
+}
+// Cập nhật viền ảnh đã chọn, dòng tóm tắt và nhãn trong danh sách truy vấn
+function refresh(){
+  const q = Q[cur];
   document.querySelectorAll(".card").forEach(c => c.classList.toggle("sel", q.relevant_ids.includes(c.dataset.id)));
   $("summary").textContent = q.relevant_ids.length + " ảnh phù hợp: " + q.relevant_ids.join(" ");
-  [...$("q").options].forEach((o,i) => o.textContent = Q[i].query_id + (Q[i].text ? " — " + Q[i].text.slice(0,50) : " (trống)"));
+  [...$("q").options].forEach((o,i) => o.textContent = Q[i].query_id + (Q[i].text.trim() ? " — " + Q[i].text.trim().slice(0,50) : " (trống)"));
 }
-function save(){ const q = Q[cur]; q.text = $("text").value.trim(); q.text_en = $("text_en").value.trim(); q.source_img_id = $("src").value.trim(); }
-Q.forEach((q,i) => { const o = document.createElement("option"); o.value = i; $("q").appendChild(o); });
-$("q").onchange = e => { save(); cur = +e.target.value; render(); };
-["text","text_en","src"].forEach(id => $(id).oninput = () => { save(); render(); });
+// Lưu nguyên văn những gì đang gõ (không cắt khoảng trắng ở đây, nếu không sẽ không gõ được dấu cách)
+function save(){ const q = Q[cur]; q.text = $("text").value; q.text_en = $("text_en").value; q.source_img_id = $("src").value; }
+Q.forEach((q,i) => { q.text = q.text || ""; q.text_en = q.text_en || ""; q.source_img_id = q.source_img_id || "";
+  const o = document.createElement("option"); o.value = i; $("q").appendChild(o); });
+$("q").onchange = e => { save(); cur = +e.target.value; fillInputs(); refresh(); };
+["text","text_en","src"].forEach(id => $(id).addEventListener("input", () => { save(); refresh(); }));
 document.querySelectorAll(".card").forEach(c => c.onclick = () => {
   const r = Q[cur].relevant_ids, id = c.dataset.id, k = r.indexOf(id);
-  k >= 0 ? r.splice(k,1) : r.push(id); r.sort(); render();
+  k >= 0 ? r.splice(k,1) : r.push(id); r.sort(); refresh();
 });
 function download(){
   save();
-  const blob = new Blob([JSON.stringify(Q, null, 2)], {type: "application/json"});
+  // Chỉ chuẩn hóa lúc xuất file: bỏ khoảng trắng thừa, chuẩn Unicode NFC cho tiếng Việt
+  const clean = s => (s || "").replace(/\\s+/g, " ").trim().normalize("NFC");
+  const out = Q.map(q => ({...q, text: clean(q.text), text_en: clean(q.text_en), source_img_id: clean(q.source_img_id)}));
+  const blob = new Blob([JSON.stringify(out, null, 2)], {type: "application/json"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "queries.json"; a.click();
 }
-render();
+fillInputs(); refresh();
 </script></body></html>"""
 
 

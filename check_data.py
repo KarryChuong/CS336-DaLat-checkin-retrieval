@@ -3,7 +3,7 @@
 Kiểm tra dataset/dataset.json và dataset/queries.json:
 - ID ảnh / ID truy vấn không trùng, file ảnh tồn tại, caption không rỗng
 - relevant_ids của mỗi truy vấn phải là ID ảnh có thật, source_img_id nằm trong relevant_ids
-- Số ảnh (50) và số truy vấn (10) đúng yêu cầu đề
+- Số ảnh (55) và số truy vấn (10) 
 
 Chạy:  python check_data.py
 """
